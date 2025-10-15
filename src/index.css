@@ -1,0 +1,163 @@
+/* DataTable.css */
+.datatable-wrapper {
+  max-width: 1000px;
+  margin: 40px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 0 20px;
+  color: #333;
+}
+
+h2 {
+  text-align: left;
+  font-weight: 600;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 20px;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1.8px solid #ddd;
+  border-radius: 6px;
+  color: #444;
+  font-weight: 400;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.search-input::placeholder {
+  color: #999;
+  font-weight: 400;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #1976d2;
+  box-shadow: 0 0 8px #1976d270;
+}
+
+.table-container {
+  overflow-x: auto;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px #00000010;
+  background: white;
+}
+
+.datatable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 820px;
+}
+
+.datatable thead {
+  background-color: #f9fafb;
+  border-bottom: 2px solid #ddd;
+  color: #666;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.datatable th,
+.datatable td {
+  padding: 14px 12px;
+  text-align: left;
+  vertical-align: middle;
+  white-space: nowrap;
+  border-bottom: 1.2px solid #eee;
+}
+
+.sortable {
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+}
+
+.sort-arrow {
+  position: absolute;
+  right: 8px;
+  font-size: 12px;
+  color: #bbb;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  font-weight: 700;
+}
+
+.datatable tbody tr:hover {
+  background-color: #f3f6fc;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.selected-row {
+  background-color: #d9e8fc !important;
+}
+
+.no-data {
+  text-align: center;
+  padding: 20px 0;
+  color: #999;
+  font-style: italic;
+}
+
+/* User info in first column: avatar and text */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  background-color: #1976d2;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.user-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.user-text strong {
+  font-weight: 600;
+  font-size: 15px;
+  color: #222;
+}
+
+.user-email {
+  font-size: 13px;
+  color: #888;
+  margin-top: 2px;
+  user-select: text;
+}
+
+/* Talent Card Link */
+.talent-card-link {
+  font-size: 13px;
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: 600;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.talent-card-link:hover,
+.talent-card-link:focus {
+  text-decoration: underline;
+  outline: none;
+}
